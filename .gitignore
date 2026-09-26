@@ -5,6 +5,14 @@ env/
 build/
 dist/
 
+
+# Arquivos de compilação
+build/
+dist/
+*.o
+*.pyc
+__pycache__/
+
 # Dados e gráficos gerados por código
 data/*.png
 
@@ -17,3 +25,6 @@ Thumbs.db
 # Dependências
 node_modules/
 *.log
+
+# Dados e imagens gerados
+data/**/*.png
