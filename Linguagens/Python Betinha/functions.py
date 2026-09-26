@@ -1,9 +1,6 @@
 from collections import deque
 from automata import Automato, lambida
 
-# Presumindo a existência da classe Automato e da função lambida no módulo/escopo:
-# from automato import Automato, lambida
-
 
 def testar_palavra(af, palavra):
   estado_atual = lambida(set(af.estado_inicial), af.transicoes)
@@ -289,5 +286,3 @@ def complemento_AF(af):
       af.alfabeto, af.estados, af.estado_inicial, novos_finais, af.transicoes
   )
 
-
-print("functions -- tudo legal por aqui :D")

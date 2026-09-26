@@ -39,9 +39,6 @@ class Automato:
         }
 
     def salvar_json(self, destino, chave="automato1"):
-        """Salva o autômato em um arquivo JSON.
-        'destino' pode ser um Path de diretório + nome, ou o Path direto do arquivo.
-        """
         if isinstance(destino, Path) and destino.is_dir():
             caminho_arquivo = destino / f"{chave}.json"
         elif isinstance(destino, (str, Path)) and not str(destino).endswith(".json"):
@@ -76,4 +73,3 @@ def lambida(estados_conjunto, transicoes):
         return resultado
 
 
-print("automata -- tudo legal por aqui :D")

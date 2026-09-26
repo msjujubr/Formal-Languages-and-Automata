@@ -2,10 +2,11 @@ import json
 from pathlib import Path
 import sys
 
+from sacanagens import salvar_grafo
 from automata import Automato
 from functions import *
 
-if __name__ == "__main__":
+def main():
   input_dir = Path("data/input")
   json_path = input_dir / "input_test.json"
   output_dir = Path("data/output")
@@ -18,7 +19,6 @@ if __name__ == "__main__":
   with open(json_path, "r", encoding="utf-8") as f:
     conteudo_json = json.load(f)
 
-  # Carrega AF1 e AF2 na memória logo na inicialização
   print("Carregando autômatos em memória...")
   AF1_bruto = Automato.from_dict(conteudo_json["automato1"])
 
@@ -37,6 +37,7 @@ if __name__ == "__main__":
     AF2 = AF1_bruto
 
   print(f"Autômato AF1 Carregado: {AF}\n")
+  salvar_grafo(AF, "data/output/output_Py/grafo")
 
   while True:
     print("\n--- Terminal Homoafetivo ---")
@@ -111,3 +112,8 @@ if __name__ == "__main__":
 
       case _:
         print("\nOpção inválida! Escolha um número de 0 a 9.")
+
+
+if __name__ == "__main__":
+  print("Awebo")
+  main()

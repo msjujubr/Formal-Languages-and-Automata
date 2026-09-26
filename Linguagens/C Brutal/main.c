@@ -4,32 +4,11 @@
 #include "automata.h"
 #include "funciones.h"
 
-void carregar_exemplo_automato(Automato *af1, Automato *af2) {
-    init_automato(af1);
-
-    adicionar_string(af1->alfabeto, &af1->tam_alfabeto, "a");
-    adicionar_string(af1->alfabeto, &af1->tam_alfabeto, "b");
-
-    adicionar_string(af1->estados, &af1->tam_estados, "q0");
-    adicionar_string(af1->estados, &af1->tam_estados, "q1");
-
-    adicionar_string(af1->estado_inicial, &af1->tam_estado_inicial, "q0");
-    adicionar_string(af1->estados_finais, &af1->tam_estados_finais, "q1");
-
-    strcpy(af1->transicoes[0].orig, "q0"); strcpy(af1->transicoes[0].dest, "q0"); strcpy(af1->transicoes[0].simb, "a");
-    strcpy(af1->transicoes[1].orig, "q0"); strcpy(af1->transicoes[1].dest, "q1"); strcpy(af1->transicoes[1].simb, "b");
-    strcpy(af1->transicoes[2].orig, "q1"); strcpy(af1->transicoes[2].dest, "q1"); strcpy(af1->transicoes[2].simb, "b");
-    af1->tam_transicoes = 3;
-
-    *af2 = *af1;
-}
 
 int main() {
     Automato AF1_bruto, AF2_bruto, AF, AF2, af_res;
 
     printf("Carregando autômatos em memória...\n");
-    carregar_exemplo_automato(&AF1_bruto, &AF2_bruto);
-
     AF = AF1_bruto;
     AF2 = AF2_bruto;
 
