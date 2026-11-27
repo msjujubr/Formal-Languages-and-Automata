@@ -363,9 +363,9 @@ A palavra `abb` é rejeitada, pois, após alcançar \($Q2$\), não existe transi
 ##  Execução
 Consulte diretamente a seção correspondente à linguagem desejada:
 
-- [Execução da versão Python](EXECUCAO.md#4-executar-a-versão-python);
-- [Compilação e execução da versão C](EXECUCAO.md#5-compilar-e-executar-a-versão-c);
-- [Compilação e execução da versão C++](EXECUCAO.md#6-compilar-e-executar-a-versão-c).
+- [Execução da versão Python](./EXECUCAO.md#execucao-python);
+- [Compilação e execução da versão C](./EXECUCAO.md#execucao-c);
+- [Compilação e execução da versão C++](./EXECUCAO.md#execucao-cpp).
 
 Todos os comandos do guia devem ser executados a partir da raiz do projeto, para que os caminhos relativos de entrada e saída sejam resolvidos corretamente.
 

@@ -83,7 +83,8 @@ Cada implementação grava seus resultados em uma pasta própria:
 | C | `data/output/C/` |
 | C++ | `data/output/Cpp/` |
 
-## Execução - PYTHON
+
+## Execução PYTHON
 **Requisitos:** Python 3+, dependências do `req.txt` caso deseje gerar o autômato em png.
 
 ```bash
@@ -148,7 +149,8 @@ data/img/output/
 
 Dessa forma, é possível visualizar tanto os autômatos originais quanto os resultados das conversões e operações realizadas pelo sistema.
 
-## Execução - C
+
+## Execução C
 **Requisitos:** `pkg-config` e `json-c` para leitura e escrita de JSON.
 
 No Linux, instale as dependências com:
@@ -189,7 +191,7 @@ O programa procura primeiro `data/input/outro_arquivo.json`. Caso não encontre,
 
 _Sempre que algum arquivo `.c` ou `.h` for modificado, execute novamente o comando de compilação desta seção._
 
-## Execução - C++
+## Execução CPP
 **Requisitos:** compilador G++, suporte a C++17, `nlohmann/json`.
 
 No Ubuntu/Debian, instale as dependências com:
@@ -229,7 +231,7 @@ O programa procura primeiro `data/input/outro_arquivo.json`. Caso não encontre,
 
 _Sempre que algum arquivo `.cpp` ou `.hpp` for modificado, execute novamente o comando de compilação desta seção._
 
-## 7. Opções do menu
+## Menu Interativo
 
 As versões disponibilizam as seguintes operações:
 
