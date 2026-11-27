@@ -1,0 +1,3 @@
+a b aa bb
+ab ba aba bab
+aab bba aabb bbaa

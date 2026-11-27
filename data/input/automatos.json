@@ -1,0 +1,110 @@
+{
+  "automato1": {
+    "descrição": "La = {w | w contenha o sufixo abc ou cba}",
+    "alfabeto": ["a", "b", "c"],
+    "estados": [
+      "q0",
+      "qa",
+      "qab",
+      "qabc",
+      "qc",
+      "qcb",
+      "qcba"
+    ],
+    "estado-inicial": "q0",
+    "estados-finais": [
+      "qabc",
+      "qcba"
+    ],
+    "transições": [
+      ["q0", "qa", "a"],
+      ["q0", "q0", "b"],
+      ["q0", "qc", "c"],
+
+      ["qa", "qa", "a"],
+      ["qa", "qab", "b"],
+      ["qa", "qc", "c"],
+
+      ["qab", "qa", "a"],
+      ["qab", "q0", "b"],
+      ["qab", "qabc", "c"],
+
+      ["qabc", "qa", "a"],
+      ["qabc", "q0", "b"],
+      ["qabc", "qc", "c"],
+
+      ["qc", "qa", "a"],
+      ["qc", "qcb", "b"],
+      ["qc", "qc", "c"],
+
+      ["qcb", "qcba", "a"],
+      ["qcb", "q0", "b"],
+      ["qcb", "qc", "c"],
+
+      ["qcba", "qa", "a"],
+      ["qcba", "q0", "b"],
+      ["qcba", "qc", "c"]
+    ]
+  },
+  "automato2": {
+    "descrição": "Lb = {w | w contenha pelo menos 3 ocorrências de abc}",
+    "alfabeto": ["a", "b", "c"],
+    "estados": [
+      "p0",
+      "pa0",
+      "pab0",
+      "p1",
+      "pa1",
+      "pab1",
+      "p2",
+      "pa2",
+      "pab2",
+      "p3"
+    ],
+    "estado-inicial": "p0",
+    "estados-finais": [
+      "p3"
+    ],
+    "transições": [
+      ["p0", "pa0", "a"],
+      ["p0", "p0", "b"],
+      ["p0", "p0", "c"],
+
+      ["pa0", "pa0", "a"],
+      ["pa0", "pab0", "b"],
+      ["pa0", "p0", "c"],
+
+      ["pab0", "pa0", "a"],
+      ["pab0", "p0", "b"],
+      ["pab0", "p1", "c"],
+
+      ["p1", "pa1", "a"],
+      ["p1", "p1", "b"],
+      ["p1", "p1", "c"],
+
+      ["pa1", "pa1", "a"],
+      ["pa1", "pab1", "b"],
+      ["pa1", "p1", "c"],
+
+      ["pab1", "pa1", "a"],
+      ["pab1", "p1", "b"],
+      ["pab1", "p2", "c"],
+
+      ["p2", "pa2", "a"],
+      ["p2", "p2", "b"],
+      ["p2", "p2", "c"],
+
+      ["pa2", "pa2", "a"],
+      ["pa2", "pab2", "b"],
+      ["pa2", "p2", "c"],
+
+      ["pab2", "pa2", "a"],
+      ["pab2", "p2", "b"],
+      ["pab2", "p3", "c"],
+
+      ["p3", "p3", "a"],
+      ["p3", "p3", "b"],
+      ["p3", "p3", "c"]
+    ]
+  }
+}

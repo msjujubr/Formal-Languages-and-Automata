@@ -5,11 +5,11 @@ env/
 build/
 dist/
 
-
 # Arquivos de compilação
 build/
 dist/
 *.o
+*.ppu
 *.pyc
 __pycache__/
 
